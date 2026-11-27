@@ -1,0 +1,31 @@
+Top Travellers
+
+https://leetcode.com/problems/top-travellers/description/
+
+Solved 2026-11-27
+
+Write a solution to report the distance traveled by each user.
+
+Return the result table ordered by travelled_distance in descending order, if two or more users traveled the same distance, order them by their name in ascending order.
+
+## solution
+
+```{sql}
+-- Write your PostgreSQL query statement below
+SELECT
+    u.name AS name,
+    COALESCE(SUM(r.distance), 0) AS travelled_distance
+FROM
+    Users AS u
+    LEFT OUTER JOIN Rides AS r ON u.id = r.user_id
+GROUP BY
+    u.id,
+    u.name
+ORDER BY
+    travelled_distance DESC,
+    name ASC;
+```
+
+## Explanation
+
+THe overall concept of joining the Users and Rides by the user_id, grouping by user_id (and name so that we can return the name in the result), aggregating the distance by summing, then order by travelled distance and name are very straightforward. The two little details on top of this are that we do left outer join to make sure that we keep track of all users. If a user has no rides, it just means their travelled distance is 0, not that the user shouldn't be included in the result. If the user has zero rides, then their Rides columns are null after the join, so we COALESCE the nulls to 0. 
