@@ -1,0 +1,22 @@
+Patients With a Condition
+
+https://leetcode.com/problems/patients-with-a-condition/description/
+
+Solved 2026-11-27
+
+Write a solution to find the patient_id, patient_name, and conditions of the patients who have Type I Diabetes. Type I Diabetes always starts with DIAB1 prefix.
+
+Return the result table in any order.
+
+## Solution
+
+```{sql}
+-- Write your PostgreSQL query statement below
+SELECT *
+FROM Patients
+WHERE conditions ~ '(^| )DIAB1';
+```
+
+## Explanation
+
+Another simple regular expression practice. We just have to make sure `DIAB1` is in the conditions columnn somewhere and it has to start with it. This means either the whold string starts with `DIAB1` or there's a space right before it. The `(^| )` takes care of this, followed by `DIAB1`.

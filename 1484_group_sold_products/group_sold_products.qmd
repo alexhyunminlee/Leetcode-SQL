@@ -1,0 +1,29 @@
+Group Sold Products by Date
+
+https://leetcode.com/problems/group-sold-products-by-the-date/description/
+
+Solved 2026-11-27
+
+Write a solution to find for each date the number of different products sold and their names.
+
+The sold products names for each date should be sorted lexicographically.
+
+Return the result table ordered by sell_date.
+
+## Solution
+
+```{sql}
+-- Write your PostgreSQL query statement below
+SELECT
+    sell_date,
+    COUNT(DISTINCT product) AS num_sold,
+    STRING_AGG(DISTINCT product, ',' ORDER BY product) AS products
+FROM
+    Activities
+GROUP BY
+    sell_date;
+```
+
+## Explanation
+
+Grouping by sell_date and counting by distinct product are straightforward. Using `STRING_AGG` to aggregate the product names is needed for the products column. The DISTINCT product grabs the unique product names for each sell_date. The ',' delimiter adds the comma between each of these distinct product names. The ORDER BY product determines the order of these product names that appear in this comma separated list. 
