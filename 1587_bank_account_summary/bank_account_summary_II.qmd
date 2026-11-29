@@ -1,0 +1,33 @@
+Bank Account Summary II
+
+https://leetcode.com/problems/bank-account-summary-ii/description/
+
+Solved 2026-11-28
+
+Write a solution to report the name and balance of users with a balance higher than 10000. The balance of an account is equal to the sum of the amounts of all transactions involving that account.
+
+Return the result table in any order.
+
+## Solution
+
+```{sql}
+-- Write your PostgreSQL query statement below
+SELECT
+    name,
+    balance
+FROM
+    Users AS u
+    INNER JOIN (
+        SELECT account, SUM(amount) AS balance
+        FROM Transactions
+        GROUP BY
+            account
+        HAVING
+            SUM(amount) > 10000
+    ) AS t USING(account)
+;
+```
+
+## Explanation
+
+The logic and correctness of the solution are straightforward. The use of subqueries before the join reduces the number of rows that are compared in the join operation. The GROUP BY and HAVING clauses are necessary and require comparing all rows regardless whether that's done before or after the join operation. Therefore, performing it inside the subquery first is more efficient than joining first then performing the GROUP BY and HAVING clauses.
