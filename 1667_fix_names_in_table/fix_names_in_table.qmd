@@ -1,0 +1,27 @@
+Fix Names in a Table
+
+https://leetcode.com/problems/fix-names-in-a-table/
+
+Solved 2026-11-29
+
+Write a solution to fix the names so that only the first character is uppercase and the rest are lowercase.
+
+Return the result table ordered by user_id.
+
+## Solution
+
+```{sql}
+-- Write your PostgreSQL query statement below
+SELECT
+    user_id,
+    UPPER(LEFT(name, 1)) || LOWER(SUBSTR(name,2)) AS name
+FROM
+    Users
+ORDER BY
+    user_id
+;
+```
+
+## Explanation
+
+This solution requires an assumption that the `name` column starts with a letter. This is because we explicitly only grab the first character from the left of the `name` column to capitalize, and the rest of the `name` column are converted to lowercase. This does seem to be the case, and the rest of the solution is straightforward.
