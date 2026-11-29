@@ -1,0 +1,30 @@
+Customer Who Visited but Did Not Make Any Transactions
+
+https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/description/
+
+Solved 2026-11-28
+
+Write a solution to find the IDs of the users who visited without making any transactions and the number of times they made these types of visits.
+
+Return the result table sorted in any order.
+
+## Solution
+
+```{sql}
+-- Write your PostgreSQL query statement below
+SELECT
+    customer_id,
+    COUNT(*) AS count_no_trans
+FROM
+    Visits AS v
+    LEFT OUTER JOIN Transactions AS t USING(visit_id)
+WHERE
+    t.transaction_id IS NULL
+GROUP BY
+    customer_id
+;
+```
+
+## Explanation
+
+The left outer join allows us to check the rows where there aren't any matching transactions (i.e. the `transaction_id` is `NULL`). We group by customer id to calculate how many visits each customer made without making any transactions. We return this count as `count_no_trans`.
