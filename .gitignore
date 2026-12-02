@@ -1,0 +1,19 @@
+# Python (scripts/)
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Quarto
+/.quarto/
+**/_site/
+**/.quarto/
+# rendered write-ups (regenerate with `quarto render <file>.qmd`)
+problems/**/*.html
+problems/**/*_files/

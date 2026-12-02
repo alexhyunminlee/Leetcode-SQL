@@ -1,0 +1,32 @@
+---
+title: "Not Boring Movies"
+number: 620
+difficulty: Easy
+url: https://leetcode.com/problems/not-boring-movies/
+date: 2026-08-29
+categories: [filtering]
+---
+
+## Problem
+
+Write a solution to report the movies with an odd-numbered ID and a description that is not "boring".
+
+Return the result table ordered by rating in descending order.
+
+## Solution
+
+```{sql}
+-- Write your PostgreSQL query statement below
+SELECT *
+FROM Cinema
+WHERE
+    id % 2 != 0
+    AND description != 'boring'
+ORDER BY
+    rating DESC
+;
+```
+
+## Explanation
+
+The first condition in the WHERE clause selects odd id movies, the second condition filters out boring movies, and the ORDER BY clause sorts the results by rating in descending order. 

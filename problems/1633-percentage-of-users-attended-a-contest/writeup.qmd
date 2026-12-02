@@ -1,0 +1,42 @@
+---
+title: "Percentage of Users Attended a Contest"
+number: 1633
+difficulty: Easy
+url: https://leetcode.com/problems/percentage-of-users-attended-a-contest/
+date: 2026-11-29
+categories: [cte, cross-join, subquery, aggregation]
+---
+
+## Problem
+
+Write a solution to find the percentage of the users registered in each contest rounded to two decimals.
+
+Return the result table ordered by percentage in descending order. In case of a tie, order it by contest_id in ascending order.
+
+## Solution
+
+```{sql}
+-- Write your PostgreSQL query statement below
+WITH t AS(
+    SELECT COUNT(*) AS total
+    FROM Users
+)
+SELECT
+    contest_id,
+    ROUND(r.participants::numeric / t.total * 100, 2) AS percentage
+FROM
+    (
+        SELECT contest_id, COUNT(DISTINCT user_id) AS participants
+        FROM Register
+        GROUP BY contest_id
+    ) As r
+    CROSS JOIN t
+ORDER BY
+    r.participants DESC,
+    contest_id ASC
+;
+```
+
+## Explanation
+
+A necessary assumption here is that the `Register` table does not contain and `user_id` that does not exist in the `Users` table. Then, the percentage of users attending a contest is simply the number of unique `user_id` for each contest_id, divided by the total number of rows in the `Users` table (we don't even need to worry about the uniqueness, since contest_id, user_id is the primary key of the `Register` table, but anyway). The total number of users is computed using a CTE. This step is O(n) based on the number of rows in the `Users` table, and is required for the percentage calculation, so doing it once and reusing that table is just as efficient as any other way. Then, using a subquery to return the number of unique `user_id` for each `contest_id` first and then performing the CROSS JOIN is better, because the grouping reduces the number of rows in the cross join. Since the total number of users is constant, we can just sort by the number of participants in descending order and then by contest_id in ascending order. The calculation of the percentage needs to happen for each contest_id, so our final query is just about as efficient as it can be. 

@@ -1,0 +1,33 @@
+---
+title: "Game Play Analysis I"
+number: 511
+difficulty: Easy
+url: https://leetcode.com/problems/game-play-analysis-i/
+date: 2026-08-25
+categories: [distinct-on]
+---
+
+## Problem
+
+Write a solution to find the first login date for each player.
+
+Return the result table in any order.
+
+## Solution
+
+```{sql}
+-- Write your PostgreSQL query statement below
+SELECT
+    DISTINCT ON(player_id) player_id,
+    event_date AS first_login
+FROM
+    Activity
+ORDER BY
+    player_id,
+    event_date ASC
+;
+```
+
+## Explanation
+
+_TODO: explanation not written yet._

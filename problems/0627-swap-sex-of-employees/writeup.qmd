@@ -1,0 +1,27 @@
+---
+title: "Swap Sex of Employees"
+number: 627
+difficulty: Easy
+url: https://leetcode.com/problems/swap-sex-of-employees/
+date: 2026-10-03
+categories: [update, case]
+---
+
+## Problem
+
+Write a solution to swap all `'f'` and `'m'` values (i.e., change all `'f'` values to `'m'` and vice versa) with a single update statement and no intermediate temporary tables.
+
+## Solution
+
+```sql
+UPDATE Salary
+SET sex = CASE
+    WHEN sex = 'm' THEN 'f'
+    ELSE 'm'
+END
+;
+```
+
+## Explanation
+
+The solution is straightforward. We write an UPDATE statement that changes sex to f if it is currently m. Otherwise (which covers all cases due to the enum type described), we change f to m.
