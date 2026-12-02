@@ -66,18 +66,24 @@ Leetcode-SQL/
 ├── problems/
 │   └── 1693-daily-leads-and-partners/
 │       ├── solution.sql      the accepted solution, as submitted
-│       └── writeup.qmd       problem, solution and explanation (Quarto)
+│       ├── writeup.qmd       problem, solution and explanation (Quarto)
+│       └── benchmark/        optional: blind test-data generator and results.json
 ├── scripts/
 │   ├── new_problem.py        scaffolds a new problem folder from its URL
+│   ├── benchmark.py          times a solution on generated data (EXPLAIN ANALYZE)
 │   └── update_readme.py      rebuilds this README's tracker and charts
 ├── assets/                   generated progress charts (don't edit by hand)
-└── .claude/skills/           Claude Code skill: send a problem URL, get the folder
+└── .claude/
+    ├── skills/               Claude Code skills: scaffold a problem, benchmark a solution
+    └── agents/               the blind test-data generator the benchmark skill uses
 ```
 
 - **Folder names** are the problem number padded to four digits plus the problem's
   LeetCode slug, `NNNN-<slug>`. Folders sort in problem order, and the slug maps
   straight back to `https://leetcode.com/problems/<slug>/`.
-- **Write-ups follow one outline:** `## Problem`, `## Solution`, `## Explanation`.
+- **Write-ups follow one outline:** `## Problem` (LeetCode's full statement: table
+  schemas, task, and worked examples), `## Solution`, `## Explanation`. A benchmarked
+  problem also gets a generated `## Performance` block at the end.
 - **The write-up's front matter is the single source of truth** for the tracker:
 
   ```yaml
@@ -107,17 +113,36 @@ python3 scripts/new_problem.py https://leetcode.com/problems/find-followers-coun
 python3 scripts/update_readme.py
 ```
 
-Step 1 fetches the number, title, difficulty and problem statement from leetcode.com.
-It only accepts Database problems. The solution file starts empty, and the tracker
-doesn't count a problem until it holds a solution. Worked examples are left out of the
-statement unless you pass `--examples`. Offline, or for a premium problem, pass
-`--number`, `--title` and `--difficulty` yourself and paste the statement in.
+Step 1 fetches the number, title, difficulty and full problem statement (schemas,
+task and worked examples) from leetcode.com. It only accepts Database problems. The
+solution file starts empty, and the tracker doesn't count a problem until it holds a
+solution. Offline, or for a premium problem, pass `--number`, `--title` and
+`--difficulty` yourself and paste the statement in.
+`python3 scripts/new_problem.py --refresh <number>` (or `--refresh --all`) re-fetches
+the statement of existing problems, rewriting only their `## Problem` section.
 
 In Claude Code, sending a LeetCode problem URL (or `/new-leetcode-problem <url>`) runs
 the same step through the project skill in
 [.claude/skills/new-leetcode-problem](.claude/skills/new-leetcode-problem/SKILL.md),
 which also suggests `categories`.
 
+## Benchmarking a solution
+
+In Claude Code, ask for a benchmark ("benchmark 1729", or `/benchmark-solution 1729`).
+The [benchmark-solution skill](.claude/skills/benchmark-solution/SKILL.md) works like this:
+
+1. A fresh agent that sees only the problem statement, never the solution, writes a
+   test-data generator, the statement's examples as SQL, and an independent reference
+   query. This keeps the test data from being shaped to fit the solution.
+2. `scripts/benchmark.py validate` checks those files, and `adopt` seals them into the
+   problem's `benchmark/` folder.
+3. `scripts/benchmark.py run <number>` checks the solution against the examples and
+   the reference, then times it with `EXPLAIN ANALYZE` at 1K, 10K, 100K and 1M rows.
+
+Every run uses a throwaway PostgreSQL cluster (`initdb` from your PATH) that's deleted
+afterwards. Only the metrics are kept, in `benchmark/results.json` and a generated
+`## Performance` section in the write-up.
+
 `python3 scripts/update_readme.py --check` changes nothing and exits non-zero if the
-README or charts are out of date, which suits a pre-commit hook or CI. Both scripts use
-only the Python standard library (3.9+).
+README or charts are out of date, which suits a pre-commit hook or CI. The scripts use
+only the Python standard library (3.9+); `benchmark.py` also needs PostgreSQL installed.
