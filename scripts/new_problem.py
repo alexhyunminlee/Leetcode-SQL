@@ -3,11 +3,18 @@
 
     python3 scripts/new_problem.py https://leetcode.com/problems/find-followers-count/
 
-The number, title, difficulty and problem statement are fetched from leetcode.com.
-This repo holds SQL (Database) problems only, so other problems are refused. The
-solution file and the write-up's Solution and Explanation sections are left empty
-for you to fill in; the worked examples are left out of the statement unless you
-pass --examples.
+The number, title, difficulty and the full problem statement (the table schemas,
+the task and the worked examples with their input and output tables) are fetched
+from leetcode.com. This repo holds SQL (Database) problems only, so other problems
+are refused. The solution file and the write-up's Solution and Explanation sections
+are left empty for you to fill in. Pass --no-examples to leave the worked examples out.
+
+    python3 scripts/new_problem.py --refresh 1729 find-followers-count
+    python3 scripts/new_problem.py --refresh --all
+
+--refresh re-fetches the statement of problems that already have a folder and
+rewrites only their write-up's `## Problem` section; the front matter, solution
+and explanation are left exactly as they are.
 
 Offline, or for a premium problem whose details LeetCode won't share, pass
 --number, --title and --difficulty and paste the statement in yourself.
@@ -21,6 +28,7 @@ import datetime as dt
 import json
 import re
 import sys
+import time
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -208,6 +216,62 @@ def html_to_markdown(html: str, examples: bool = False) -> str:
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
 
 
+# --------------------------------------------------------------------------- refresh
+
+PROBLEM_SECTION_RE = re.compile(r"^## Problem[ \t]*\n(.*?)(?=^## |\Z)", re.M | re.S)
+
+
+def find_folder(problem: str) -> Path:
+    """An existing problem folder from a URL, slug, number or folder name."""
+    problem = problem.strip().rstrip("/")
+    if problem.isdigit():
+        matches = sorted((ROOT / "problems").glob(f"{int(problem):04d}-*"))
+    else:
+        name = Path(problem).name
+        if re.fullmatch(r"\d{4}-[a-z0-9-]+", name):
+            matches = [ROOT / "problems" / name]
+        else:
+            matches = sorted((ROOT / "problems").glob(f"[0-9][0-9][0-9][0-9]-{slug_from(problem)}"))
+    matches = [m for m in matches if (m / "writeup.qmd").is_file()]
+    if len(matches) != 1:
+        raise LookupError(f"no problem folder with a writeup.qmd matches {problem!r}")
+    return matches[0]
+
+
+def refresh(problem: str, examples: bool) -> bool:
+    """Rewrite one existing write-up's `## Problem` section from leetcode.com."""
+    try:
+        folder = find_folder(problem)
+    except LookupError as exc:
+        print(f"  skipped {problem}: {exc}", file=sys.stderr)
+        return False
+    rel = folder.relative_to(ROOT).as_posix()
+    slug = folder.name.split("-", 1)[1]
+    writeup = folder / "writeup.qmd"
+    text = writeup.read_text(encoding="utf-8")
+    section = PROBLEM_SECTION_RE.search(text)
+    if not section:
+        print(f"  skipped {rel}: writeup.qmd has no `## Problem` section", file=sys.stderr)
+        return False
+    try:
+        info = lookup(slug)
+    except Exception as exc:
+        print(f"  skipped {rel}: couldn't look it up on leetcode.com ({exc})", file=sys.stderr)
+        return False
+    if not info.get("content"):
+        reason = "it's a premium problem" if info.get("isPaidOnly") else "LeetCode didn't return it"
+        print(f"  skipped {rel}: no statement because {reason}; paste it in by hand", file=sys.stderr)
+        return False
+    statement = html_to_markdown(info["content"], examples)
+    new = text[: section.start(1)] + "\n" + statement + "\n\n" + text[section.end(1) :]
+    if new == text:
+        print(f"  unchanged {rel}")
+    else:
+        writeup.write_text(new, encoding="utf-8")
+        print(f"  refreshed {rel}")
+    return True
+
+
 # --------------------------------------------------------------------------- main
 
 
@@ -216,15 +280,46 @@ def main() -> int:
         description=__doc__.split("\n\n")[0], formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="\n\n".join(__doc__.split("\n\n")[1:]),
     )
-    parser.add_argument("problem", help="LeetCode problem URL or slug, e.g. find-followers-count")
+    parser.add_argument(
+        "problem", nargs="*",
+        help="LeetCode problem URL or slug, e.g. find-followers-count (with --refresh: also a number or folder)",
+    )
     parser.add_argument("--number", type=int, help="problem number")
     parser.add_argument("--title", help="official problem title")
     parser.add_argument("--difficulty", type=str.capitalize, choices=["Easy", "Medium", "Hard"])
     parser.add_argument("--date", default=dt.date.today().isoformat(), help="date solved (default: today)")
-    parser.add_argument("--examples", action="store_true", help="keep the worked examples in the statement")
+    parser.add_argument(
+        "--no-examples", dest="examples", action="store_false",
+        help="leave the worked examples out of the statement (they're kept by default)",
+    )
+    parser.add_argument("--examples", action="store_true", help=argparse.SUPPRESS)  # the default; kept for old habits
+    parser.add_argument(
+        "--refresh", action="store_true",
+        help="re-fetch the statement of existing problems and rewrite only their `## Problem` section",
+    )
+    parser.add_argument("--all", action="store_true", help="with --refresh: every folder in problems/")
     args = parser.parse_args()
 
-    slug = slug_from(args.problem)
+    if args.refresh:
+        targets = (
+            [f.name for f in sorted((ROOT / "problems").iterdir()) if (f / "writeup.qmd").is_file()]
+            if args.all else args.problem
+        )
+        if not targets:
+            parser.error("--refresh needs problems to refresh, or --all")
+        ok = 0
+        for i, target in enumerate(targets):
+            if i:
+                time.sleep(0.5)  # be gentle with leetcode.com
+            ok += refresh(target, args.examples)
+        print(f"{ok} of {len(targets)} statements refreshed.")
+        return 0 if ok == len(targets) else 1
+    if args.all:
+        parser.error("--all only goes with --refresh")
+    if len(args.problem) != 1:
+        parser.error("give exactly one problem URL or slug to scaffold")
+
+    slug = slug_from(args.problem[0])
     info: dict = {}
     try:
         info = lookup(slug)
