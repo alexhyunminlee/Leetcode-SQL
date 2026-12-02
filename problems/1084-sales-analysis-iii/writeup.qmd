@@ -84,7 +84,7 @@ We return only product 1 as it is the product that was only sold in the spring o
 ## Solution
 
 ```{sql}
-# Write your MySQL query statement below
+-- Write your PostgreSQL query statement below
 WITH sold_first_quarter AS (
     SELECT DISTINCT
         product_id,

@@ -1,4 +1,4 @@
-# Write your MySQL query statement below
+-- Write your PostgreSQL query statement below
 WITH sold_first_quarter AS (
     SELECT DISTINCT
         product_id,
