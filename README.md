@@ -74,7 +74,7 @@ Leetcode-SQL/
 │   └── update_readme.py      rebuilds this README's tracker and charts
 ├── assets/                   generated progress charts (don't edit by hand)
 └── .claude/
-    ├── skills/               Claude Code skills: scaffold a problem, benchmark a solution
+    ├── skills/               Claude Code skills: scaffold a problem, benchmark a solution, update this README
     └── agents/               the blind test-data generator the benchmark skill uses
 ```
 
