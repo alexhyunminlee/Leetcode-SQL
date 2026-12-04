@@ -8,12 +8,12 @@ PostgreSQL and comes with a write-up of the problem, the solution, and why it wo
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/progress-dark.svg">
-  <img src="assets/progress-light.svg" width="840" alt="Progress chart: 37 problems solved (Easy 37, Medium 0, Hard 0), the cumulative count over time, and a calendar of problems solved per day.">
+  <img src="assets/progress-light.svg" width="840" alt="Progress chart: 43 problems solved (Easy 43, Medium 0, Hard 0), the cumulative count over time, and a calendar of problems solved per day.">
 </picture>
 
-## Problems (37)
+## Problems (43)
 
-**37 problems solved** · 🟢 Easy 37 · 🟡 Medium 0 · 🔴 Hard 0
+**43 problems solved** · 🟢 Easy 43 · 🟡 Medium 0 · 🔴 Hard 0
 
 | # | Problem | Difficulty | Techniques | Solved | Files |
 |--:|---------|------------|------------|--------|-------|
@@ -53,9 +53,15 @@ PostgreSQL and comes with a write-up of the problem, the solution, and why it wo
 | 1667 | [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | 🟢 Easy | `string` | 2026-11-29 | [solution](problems/1667-fix-names-in-a-table/solution.sql) · [write-up](problems/1667-fix-names-in-a-table/writeup.qmd) |
 | 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | 🟢 Easy | `string` | 2026-11-29 | [solution](problems/1683-invalid-tweets/solution.sql) · [write-up](problems/1683-invalid-tweets/writeup.qmd) |
 | 1693 | [Daily Leads and Partners](https://leetcode.com/problems/daily-leads-and-partners/) | 🟢 Easy | `aggregation` | 2026-12-02 | [solution](problems/1693-daily-leads-and-partners/solution.sql) · [write-up](problems/1693-daily-leads-and-partners/writeup.qmd) |
+| 1729 | [Find Followers Count](https://leetcode.com/problems/find-followers-count/) | 🟢 Easy | `aggregation` | 2026-12-02 | [solution](problems/1729-find-followers-count/solution.sql) · [write-up](problems/1729-find-followers-count/writeup.qmd) |
+| 1731 | [The Number of Employees Which Report to Each Employee](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/) | 🟢 Easy | `self-join` `aggregation` | 2026-12-03 | [solution](problems/1731-the-number-of-employees-which-report-to-each-employee/solution.sql) · [write-up](problems/1731-the-number-of-employees-which-report-to-each-employee/writeup.qmd) |
+| 1741 | [Find Total Time Spent by Each Employee](https://leetcode.com/problems/find-total-time-spent-by-each-employee/) | 🟢 Easy | `aggregation` | 2026-12-03 | [solution](problems/1741-find-total-time-spent-by-each-employee/solution.sql) · [write-up](problems/1741-find-total-time-spent-by-each-employee/writeup.qmd) |
 | 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | 🟢 Easy | `filtering` | 2026-06-15 | [solution](problems/1757-recyclable-and-low-fat-products/solution.sql) · [write-up](problems/1757-recyclable-and-low-fat-products/writeup.qmd) |
+| 1789 | [Primary Department for Each Employee](https://leetcode.com/problems/primary-department-for-each-employee/) | 🟢 Easy | `filtering` `subquery` `having` | 2026-12-03 | [solution](problems/1789-primary-department-for-each-employee/solution.sql) · [write-up](problems/1789-primary-department-for-each-employee/writeup.qmd) |
+| 1873 | [Calculate Special Bonus](https://leetcode.com/problems/calculate-special-bonus/) | 🟢 Easy | `case` `string` | 2026-12-04 | [solution](problems/1873-calculate-special-bonus/solution.sql) · [write-up](problems/1873-calculate-special-bonus/writeup.qmd) |
+| 1890 | [The Latest Login in 2020](https://leetcode.com/problems/the-latest-login-in-2020/) | 🟢 Easy | `aggregation` `dates` | 2026-12-04 | [solution](problems/1890-the-latest-login-in-2020/solution.sql) · [write-up](problems/1890-the-latest-login-in-2020/writeup.qmd) |
 
-Techniques practiced: `aggregation` ×15, `left-join` ×6, `filtering` ×5, `null-handling` ×5, `subquery` ×5, `having` ×4, `inner-join` ×4, `anti-join` ×3, `case` ×3, `dates` ×3, `string` ×3, `cross-join` ×2, `cte` ×2, `regex` ×2, `self-join` ×2, `distinct-on` ×1, `set-operations` ×1, `top-n` ×1, `update` ×1
+Techniques practiced: `aggregation` ×19, `filtering` ×6, `left-join` ×6, `subquery` ×6, `having` ×5, `null-handling` ×5, `case` ×4, `dates` ×4, `inner-join` ×4, `string` ×4, `anti-join` ×3, `self-join` ×3, `cross-join` ×2, `cte` ×2, `regex` ×2, `distinct-on` ×1, `set-operations` ×1, `top-n` ×1, `update` ×1
 
 <!-- tracker:end -->
 
