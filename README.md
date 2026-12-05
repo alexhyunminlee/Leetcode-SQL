@@ -10,12 +10,12 @@ LeetCode profile: [alexlee5124](https://leetcode.com/u/alexlee5124/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/progress-dark.svg">
-  <img src="assets/progress-light.svg" width="840" alt="Progress chart: 43 problems solved (Easy 43, Medium 0, Hard 0), the cumulative count over time, and a calendar of problems solved per day.">
+  <img src="assets/progress-light.svg" width="840" alt="Progress chart: 46 problems solved (Easy 46, Medium 0, Hard 0), the cumulative count over time, and a calendar of problems solved per day.">
 </picture>
 
-## Problems (43)
+## Problems (46)
 
-**43 problems solved** · 🟢 Easy 43 · 🟡 Medium 0 · 🔴 Hard 0
+**46 problems solved** · 🟢 Easy 46 · 🟡 Medium 0 · 🔴 Hard 0
 
 | # | Problem | Difficulty | Techniques | Solved | Files |
 |--:|---------|------------|------------|--------|-------|
@@ -62,8 +62,11 @@ LeetCode profile: [alexlee5124](https://leetcode.com/u/alexlee5124/)
 | 1789 | [Primary Department for Each Employee](https://leetcode.com/problems/primary-department-for-each-employee/) | 🟢 Easy | `filtering` `subquery` `having` | 2026-12-03 | [solution](problems/1789-primary-department-for-each-employee/solution.sql) · [write-up](problems/1789-primary-department-for-each-employee/writeup.qmd) |
 | 1873 | [Calculate Special Bonus](https://leetcode.com/problems/calculate-special-bonus/) | 🟢 Easy | `case` `string` | 2026-12-04 | [solution](problems/1873-calculate-special-bonus/solution.sql) · [write-up](problems/1873-calculate-special-bonus/writeup.qmd) |
 | 1890 | [The Latest Login in 2020](https://leetcode.com/problems/the-latest-login-in-2020/) | 🟢 Easy | `aggregation` `dates` | 2026-12-04 | [solution](problems/1890-the-latest-login-in-2020/solution.sql) · [write-up](problems/1890-the-latest-login-in-2020/writeup.qmd) |
+| 1965 | [Employees With Missing Information](https://leetcode.com/problems/employees-with-missing-information/) | 🟢 Easy | `set-operations` `anti-join` | 2026-12-05 | [solution](problems/1965-employees-with-missing-information/solution.sql) · [write-up](problems/1965-employees-with-missing-information/writeup.qmd) |
+| 1978 | [Employees Whose Manager Left the Company](https://leetcode.com/problems/employees-whose-manager-left-the-company/) | 🟢 Easy | `anti-join` `filtering` `subquery` | 2026-12-05 | [solution](problems/1978-employees-whose-manager-left-the-company/solution.sql) · [write-up](problems/1978-employees-whose-manager-left-the-company/writeup.qmd) |
+| 2356 | [Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | 🟢 Easy | `aggregation` | 2026-12-05 | [solution](problems/2356-number-of-unique-subjects-taught-by-each-teacher/solution.sql) · [write-up](problems/2356-number-of-unique-subjects-taught-by-each-teacher/writeup.qmd) |
 
-Techniques practiced: `aggregation` ×19, `filtering` ×6, `left-join` ×6, `subquery` ×6, `having` ×5, `null-handling` ×5, `case` ×4, `dates` ×4, `inner-join` ×4, `string` ×4, `anti-join` ×3, `self-join` ×3, `cross-join` ×2, `cte` ×2, `regex` ×2, `distinct-on` ×1, `set-operations` ×1, `top-n` ×1, `update` ×1
+Techniques practiced: `aggregation` ×20, `filtering` ×7, `subquery` ×7, `left-join` ×6, `anti-join` ×5, `having` ×5, `null-handling` ×5, `case` ×4, `dates` ×4, `inner-join` ×4, `string` ×4, `self-join` ×3, `cross-join` ×2, `cte` ×2, `regex` ×2, `set-operations` ×2, `distinct-on` ×1, `top-n` ×1, `update` ×1
 
 <!-- tracker:end -->
 
