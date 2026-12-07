@@ -10,12 +10,12 @@ LeetCode profile: [alexlee5124](https://leetcode.com/u/alexlee5124/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/progress-dark.svg">
-  <img src="assets/progress-light.svg" width="840" alt="Progress chart: 46 problems solved (Easy 46, Medium 0, Hard 0), the cumulative count over time, and a calendar of problems solved per day.">
+  <img src="assets/progress-light.svg" width="840" alt="Progress chart: 49 problems solved (Easy 49, Medium 0, Hard 0), the cumulative count over time, and a calendar of problems solved per day.">
 </picture>
 
-## Problems (46)
+## Problems (49)
 
-**46 problems solved** · 🟢 Easy 46 · 🟡 Medium 0 · 🔴 Hard 0
+**49 problems solved** · 🟢 Easy 49 · 🟡 Medium 0 · 🔴 Hard 0
 
 | # | Problem | Difficulty | Techniques | Solved | Files |
 |--:|---------|------------|------------|--------|-------|
@@ -65,8 +65,11 @@ LeetCode profile: [alexlee5124](https://leetcode.com/u/alexlee5124/)
 | 1965 | [Employees With Missing Information](https://leetcode.com/problems/employees-with-missing-information/) | 🟢 Easy | `set-operations` `anti-join` | 2026-12-05 | [solution](problems/1965-employees-with-missing-information/solution.sql) · [write-up](problems/1965-employees-with-missing-information/writeup.qmd) |
 | 1978 | [Employees Whose Manager Left the Company](https://leetcode.com/problems/employees-whose-manager-left-the-company/) | 🟢 Easy | `anti-join` `filtering` `subquery` | 2026-12-05 | [solution](problems/1978-employees-whose-manager-left-the-company/solution.sql) · [write-up](problems/1978-employees-whose-manager-left-the-company/writeup.qmd) |
 | 2356 | [Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | 🟢 Easy | `aggregation` | 2026-12-05 | [solution](problems/2356-number-of-unique-subjects-taught-by-each-teacher/solution.sql) · [write-up](problems/2356-number-of-unique-subjects-taught-by-each-teacher/writeup.qmd) |
+| 3436 | [Find Valid Emails](https://leetcode.com/problems/find-valid-emails/) | 🟢 Easy | `regex` `filtering` | 2026-12-07 | [solution](problems/3436-find-valid-emails/solution.sql) · [write-up](problems/3436-find-valid-emails/writeup.qmd) |
+| 3465 | [Find Products with Valid Serial Numbers](https://leetcode.com/problems/find-products-with-valid-serial-numbers/) | 🟢 Easy | `regex` `filtering` | 2026-12-07 | [solution](problems/3465-find-products-with-valid-serial-numbers/solution.sql) · [write-up](problems/3465-find-products-with-valid-serial-numbers/writeup.qmd) |
+| 3570 | [Find Books with No Available Copies](https://leetcode.com/problems/find-books-with-no-available-copies/) | 🟢 Easy | `inner-join` `aggregation` `having` | 2026-12-07 | [solution](problems/3570-find-books-with-no-available-copies/solution.sql) · [write-up](problems/3570-find-books-with-no-available-copies/writeup.qmd) |
 
-Techniques practiced: `aggregation` ×20, `filtering` ×7, `subquery` ×7, `left-join` ×6, `anti-join` ×5, `having` ×5, `null-handling` ×5, `case` ×4, `dates` ×4, `inner-join` ×4, `string` ×4, `self-join` ×3, `cross-join` ×2, `cte` ×2, `regex` ×2, `set-operations` ×2, `distinct-on` ×1, `top-n` ×1, `update` ×1
+Techniques practiced: `aggregation` ×21, `filtering` ×9, `subquery` ×7, `having` ×6, `left-join` ×6, `anti-join` ×5, `inner-join` ×5, `null-handling` ×5, `case` ×4, `dates` ×4, `regex` ×4, `string` ×4, `self-join` ×3, `cross-join` ×2, `cte` ×2, `set-operations` ×2, `distinct-on` ×1, `top-n` ×1, `update` ×1
 
 <!-- tracker:end -->
 

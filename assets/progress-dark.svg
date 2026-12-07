@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="588" viewBox="0 0 840 588" role="img" aria-labelledby="title desc">
 <title id="title">LeetCode progress</title>
-<desc id="desc">46 LeetCode problems solved: 46 SQL. Latest solved on 2026-12-05.</desc>
+<desc id="desc">49 LeetCode problems solved: 49 SQL. Latest solved on 2026-12-07.</desc>
 <style>text{font-family:system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif} .num{font-variant-numeric:tabular-nums}</style>
 <rect x="0.5" y="0.5" width="839" height="587" rx="12" fill="#191919" stroke="rgba(255,255,255,0.10)"/>
 <text x="24" y="40" font-size="13" fill="#9c9c9c">Problems solved</text>
-<text x="24" y="88" font-size="48" fill="#efefef" font-weight="600">46</text>
+<text x="24" y="88" font-size="48" fill="#efefef" font-weight="600">49</text>
 <text x="196" y="40" font-size="13" fill="#9c9c9c">Active days</text>
-<text x="196" y="88" font-size="28" fill="#efefef" font-weight="600">18</text>
+<text x="196" y="88" font-size="28" fill="#efefef" font-weight="600">19</text>
 <text x="332" y="40" font-size="13" fill="#9c9c9c">Longest streak</text>
 <text x="332" y="88" font-size="28" fill="#efefef" font-weight="600">4</text>
 <text x="354.24" y="88" font-size="13" fill="#9c9c9c">days</text>
@@ -14,7 +14,7 @@
 <text x="508" y="64" font-size="12" fill="#9c9c9c">Easy</text>
 <rect x="572" y="56" width="200" height="8" rx="4" fill="#2a2a2a"/>
 <rect x="572" y="56" width="200" height="8" rx="4" fill="#338ced"/>
-<text x="782" y="64" font-size="12" fill="#efefef" class="num">46</text>
+<text x="782" y="64" font-size="12" fill="#efefef" class="num">49</text>
 <text x="508" y="84" font-size="12" fill="#9c9c9c">Medium</text>
 <rect x="572" y="76" width="200" height="8" rx="4" fill="#2a2a2a"/>
 <text x="782" y="84" font-size="12" fill="#efefef" class="num">0</text>
@@ -38,37 +38,36 @@
 <line x1="56" y1="332" x2="744" y2="332" stroke="#474747" stroke-width="1"/>
 <line x1="56" y1="332" x2="56" y2="336" stroke="#474747" stroke-width="1"/>
 <text x="56" y="350" font-size="11" fill="#9c9c9c">Jun 2026</text>
-<line x1="166.4" y1="332" x2="166.4" y2="336" stroke="#474747" stroke-width="1"/>
-<text x="166.4" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Jul</text>
-<line x1="280.4" y1="332" x2="280.4" y2="336" stroke="#474747" stroke-width="1"/>
-<text x="280.4" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Aug</text>
-<line x1="394.5" y1="332" x2="394.5" y2="336" stroke="#474747" stroke-width="1"/>
-<text x="394.5" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Sep</text>
-<line x1="504.9" y1="332" x2="504.9" y2="336" stroke="#474747" stroke-width="1"/>
-<text x="504.9" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Oct</text>
-<line x1="618.9" y1="332" x2="618.9" y2="336" stroke="#474747" stroke-width="1"/>
-<text x="618.9" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Nov</text>
-<line x1="729.3" y1="332" x2="729.3" y2="336" stroke="#474747" stroke-width="1"/>
-<text x="729.3" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Dec</text>
-<path d="M56.0 332.0 H107.5 V320.8 H133.3 V312.4 H357.7 V309.6 H368.7 V301.2 H372.4 V298.4 H376.1 V295.6 H383.4 V287.2 H493.8 V278.8 H512.2 V273.2 H515.9 V267.6 H670.4 V259.2 H714.6 V248.0 H718.2 V242.4 H721.9 V231.2 H733.0 V225.6 H736.6 V217.2 H740.3 V211.6 H744.0 V203.2 H744.0 V332.0 Z" fill="#338ced" fill-opacity="0.1" stroke="none"/>
-<path d="M56.0 332.0 H107.5 V320.8 H133.3 V312.4 H357.7 V309.6 H368.7 V301.2 H372.4 V298.4 H376.1 V295.6 H383.4 V287.2 H493.8 V278.8 H512.2 V273.2 H515.9 V267.6 H670.4 V259.2 H714.6 V248.0 H718.2 V242.4 H721.9 V231.2 H733.0 V225.6 H736.6 V217.2 H740.3 V211.6 H744.0 V203.2 H744.0" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="744.0" cy="203.2" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
-<text x="754" y="207.2" font-size="12" fill="#efefef">46 solved</text>
+<line x1="165.2" y1="332" x2="165.2" y2="336" stroke="#474747" stroke-width="1"/>
+<text x="165.2" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Jul</text>
+<line x1="278.1" y1="332" x2="278.1" y2="336" stroke="#474747" stroke-width="1"/>
+<text x="278.1" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Aug</text>
+<line x1="390.9" y1="332" x2="390.9" y2="336" stroke="#474747" stroke-width="1"/>
+<text x="390.9" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Sep</text>
+<line x1="500.1" y1="332" x2="500.1" y2="336" stroke="#474747" stroke-width="1"/>
+<text x="500.1" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Oct</text>
+<line x1="613" y1="332" x2="613" y2="336" stroke="#474747" stroke-width="1"/>
+<text x="613" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Nov</text>
+<line x1="722.2" y1="332" x2="722.2" y2="336" stroke="#474747" stroke-width="1"/>
+<text x="722.2" y="350" font-size="11" fill="#9c9c9c" text-anchor="middle">Dec</text>
+<path d="M56.0 332.0 H107.0 V320.8 H132.4 V312.4 H354.5 V309.6 H365.4 V301.2 H369.1 V298.4 H372.7 V295.6 H380.0 V287.2 H489.2 V278.8 H507.4 V273.2 H511.0 V267.6 H663.9 V259.2 H707.6 V248.0 H711.2 V242.4 H714.9 V231.2 H725.8 V225.6 H729.4 V217.2 H733.1 V211.6 H736.7 V203.2 H744.0 V194.8 H744.0 V332.0 Z" fill="#338ced" fill-opacity="0.1" stroke="none"/>
+<path d="M56.0 332.0 H107.0 V320.8 H132.4 V312.4 H354.5 V309.6 H365.4 V301.2 H369.1 V298.4 H372.7 V295.6 H380.0 V287.2 H489.2 V278.8 H507.4 V273.2 H511.0 V267.6 H663.9 V259.2 H707.6 V248.0 H711.2 V242.4 H714.9 V231.2 H725.8 V225.6 H729.4 V217.2 H733.1 V211.6 H736.7 V203.2 H744.0 V194.8 H744.0" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="744.0" cy="194.8" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="754" y="198.8" font-size="12" fill="#efefef">49 solved</text>
 <line x1="24" y1="374" x2="816" y2="374" stroke="#303030" stroke-width="1"/>
 <text x="24" y="402" font-size="14" fill="#efefef" font-weight="600">Activity</text>
 <text x="24" y="420" font-size="12" fill="#9c9c9c">Problems solved per day over the past year</text>
-<text x="56" y="444" font-size="11" fill="#9c9c9c">Dec</text>
-<text x="112" y="444" font-size="11" fill="#9c9c9c">Jan</text>
-<text x="182" y="444" font-size="11" fill="#9c9c9c">Feb</text>
-<text x="238" y="444" font-size="11" fill="#9c9c9c">Mar</text>
-<text x="294" y="444" font-size="11" fill="#9c9c9c">Apr</text>
-<text x="350" y="444" font-size="11" fill="#9c9c9c">May</text>
-<text x="420" y="444" font-size="11" fill="#9c9c9c">Jun</text>
-<text x="476" y="444" font-size="11" fill="#9c9c9c">Jul</text>
-<text x="532" y="444" font-size="11" fill="#9c9c9c">Aug</text>
-<text x="602" y="444" font-size="11" fill="#9c9c9c">Sep</text>
-<text x="658" y="444" font-size="11" fill="#9c9c9c">Oct</text>
-<text x="728" y="444" font-size="11" fill="#9c9c9c">Nov</text>
+<text x="98" y="444" font-size="11" fill="#9c9c9c">Jan</text>
+<text x="168" y="444" font-size="11" fill="#9c9c9c">Feb</text>
+<text x="224" y="444" font-size="11" fill="#9c9c9c">Mar</text>
+<text x="280" y="444" font-size="11" fill="#9c9c9c">Apr</text>
+<text x="336" y="444" font-size="11" fill="#9c9c9c">May</text>
+<text x="406" y="444" font-size="11" fill="#9c9c9c">Jun</text>
+<text x="462" y="444" font-size="11" fill="#9c9c9c">Jul</text>
+<text x="518" y="444" font-size="11" fill="#9c9c9c">Aug</text>
+<text x="588" y="444" font-size="11" fill="#9c9c9c">Sep</text>
+<text x="644" y="444" font-size="11" fill="#9c9c9c">Oct</text>
+<text x="714" y="444" font-size="11" fill="#9c9c9c">Nov</text>
 <text x="24" y="475" font-size="10" fill="#9c9c9c">Mon</text>
 <text x="24" y="503" font-size="10" fill="#9c9c9c">Wed</text>
 <text x="24" y="531" font-size="10" fill="#9c9c9c">Fri</text>
@@ -262,21 +261,21 @@
 <rect x="420" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="420" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="434" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="434" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="434" y="466" width="11" height="11" rx="2" fill="#84b9f3"/>
 <rect x="434" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="434" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="434" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="434" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="434" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="448" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="448" y="466" width="11" height="11" rx="2" fill="#84b9f3"/>
+<rect x="448" y="466" width="11" height="11" rx="2" fill="#338ced"/>
 <rect x="448" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="448" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="448" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="448" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="448" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="462" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="462" y="466" width="11" height="11" rx="2" fill="#338ced"/>
+<rect x="462" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="462" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="462" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="462" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
@@ -330,21 +329,21 @@
 <rect x="560" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="560" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="560" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="560" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="560" y="536" width="11" height="11" rx="2" fill="#0e3d7e"/>
 <rect x="574" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="574" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="574" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="574" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="574" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="574" y="480" width="11" height="11" rx="2" fill="#338ced"/>
+<rect x="574" y="494" width="11" height="11" rx="2" fill="#0e3d7e"/>
+<rect x="574" y="508" width="11" height="11" rx="2" fill="#0e3d7e"/>
 <rect x="574" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="574" y="536" width="11" height="11" rx="2" fill="#0e3d7e"/>
+<rect x="574" y="536" width="11" height="11" rx="2" fill="#338ced"/>
 <rect x="588" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="588" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="588" y="480" width="11" height="11" rx="2" fill="#338ced"/>
-<rect x="588" y="494" width="11" height="11" rx="2" fill="#0e3d7e"/>
-<rect x="588" y="508" width="11" height="11" rx="2" fill="#0e3d7e"/>
+<rect x="588" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="588" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="588" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="588" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="588" y="536" width="11" height="11" rx="2" fill="#338ced"/>
+<rect x="588" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="602" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="602" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="602" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
@@ -367,20 +366,20 @@
 <rect x="630" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="630" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="644" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="644" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="644" y="466" width="11" height="11" rx="2" fill="#338ced"/>
 <rect x="644" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="644" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="644" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="644" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="644" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="658" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="658" y="466" width="11" height="11" rx="2" fill="#338ced"/>
+<rect x="644" y="536" width="11" height="11" rx="2" fill="#1b64be"/>
+<rect x="658" y="452" width="11" height="11" rx="2" fill="#1b64be"/>
+<rect x="658" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="658" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="658" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="658" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="658" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="658" y="536" width="11" height="11" rx="2" fill="#1b64be"/>
-<rect x="672" y="452" width="11" height="11" rx="2" fill="#1b64be"/>
+<rect x="658" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="672" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="672" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="672" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="672" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
@@ -415,34 +414,29 @@
 <rect x="728" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="728" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="728" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="742" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="742" y="452" width="11" height="11" rx="2" fill="#338ced"/>
 <rect x="742" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="742" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="742" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="742" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="742" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="742" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="756" y="452" width="11" height="11" rx="2" fill="#338ced"/>
+<rect x="756" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="756" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="756" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="756" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="756" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="756" y="522" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="756" y="536" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="770" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="756" y="522" width="11" height="11" rx="2" fill="#84b9f3"/>
+<rect x="756" y="536" width="11" height="11" rx="2" fill="#1b64be"/>
+<rect x="770" y="452" width="11" height="11" rx="2" fill="#84b9f3"/>
 <rect x="770" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
 <rect x="770" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="770" y="494" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="770" y="508" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="770" y="522" width="11" height="11" rx="2" fill="#84b9f3"/>
-<rect x="770" y="536" width="11" height="11" rx="2" fill="#1b64be"/>
-<rect x="784" y="452" width="11" height="11" rx="2" fill="#84b9f3"/>
-<rect x="784" y="466" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="784" y="480" width="11" height="11" rx="2" fill="#2a2a2a"/>
-<rect x="784" y="494" width="11" height="11" rx="2" fill="#1b64be"/>
-<rect x="784" y="508" width="11" height="11" rx="2" fill="#338ced"/>
-<rect x="784" y="522" width="11" height="11" rx="2" fill="#1b64be"/>
-<rect x="784" y="536" width="11" height="11" rx="2" fill="#338ced"/>
+<rect x="770" y="494" width="11" height="11" rx="2" fill="#1b64be"/>
+<rect x="770" y="508" width="11" height="11" rx="2" fill="#338ced"/>
+<rect x="770" y="522" width="11" height="11" rx="2" fill="#1b64be"/>
+<rect x="770" y="536" width="11" height="11" rx="2" fill="#338ced"/>
+<rect x="784" y="452" width="11" height="11" rx="2" fill="#2a2a2a"/>
+<rect x="784" y="466" width="11" height="11" rx="2" fill="#338ced"/>
 <text x="24" y="568" font-size="12" fill="#9c9c9c">Most in one day: 4</text>
 <text x="711.48" y="568" font-size="11" fill="#9c9c9c" text-anchor="end">Less</text>
 <rect x="717.48" y="558" width="11" height="11" rx="2" fill="#2a2a2a"/>
