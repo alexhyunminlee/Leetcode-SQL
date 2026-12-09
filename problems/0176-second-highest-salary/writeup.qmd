@@ -64,10 +64,28 @@ Output:
 +---------------------+
 ```
 
-## Solution
+## Solution 1
 
 ```{sql}
+-- Write your PostgreSQL query statement below
+SELECT (
+    SELECT DISTINCT salary
+    FROM Employee
+    ORDER BY salary DESC
+    OFFSET 1 LIMIT 1
+) AS "SecondHighestSalary";
+
+```
+
+## Solution 2
+
+```{sql}
+-- Write your PostgreSQL query statement below
+SELECT MAX(salary) AS "SecondHighestSalary"
+FROM Employee
+WHERE salary < (SELECT MAX(salary) FROM Employee);
 ```
 
 ## Explanation
 
+Solution 2 is a more efficient solution for this particular problem, but solution 1 is more general. Solution 1 requires sorting since we want to order the `salary` column (plus we deduplicate it, but it's just a negligible addition to this sorting operation). The `OFFSET` allows us to choose any n'th highest distinct salary value, not just the second highest. The sorting is the bottleneck operation here. On the other hand, the second solution only requires linear time operations, used for selecting the `MAX` of rows. The first `MAX` determines the overall highest salary. The second `MAX` determines the highest salary, excluding the first overall highest. If there aren't any (i.e. the `WHERE` clause returns empty), then just a `null` is returned. This solution is linear time overall, but it specifically works only for the "second highest distinct salary" selection, not "n'th highest distinct salary". 
