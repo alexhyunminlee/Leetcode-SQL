@@ -10,16 +10,17 @@ LeetCode profile: [alexlee5124](https://leetcode.com/u/alexlee5124/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/progress-dark.svg">
-  <img src="assets/progress-light.svg" width="840" alt="Progress chart: 49 problems solved (Easy 49, Medium 0, Hard 0), the cumulative count over time, and a calendar of problems solved per day.">
+  <img src="assets/progress-light.svg" width="840" alt="Progress chart: 51 problems solved (Easy 50, Medium 1, Hard 0), the cumulative count over time, and a calendar of problems solved per day.">
 </picture>
 
-## Problems (49)
+## Problems (51)
 
-**49 problems solved** · 🟢 Easy 49 · 🟡 Medium 0 · 🔴 Hard 0
+**51 problems solved** · 🟢 Easy 50 · 🟡 Medium 1 · 🔴 Hard 0
 
 | # | Problem | Difficulty | Techniques | Solved | Files |
 |--:|---------|------------|------------|--------|-------|
 | 175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | 🟢 Easy | `left-join` | 2026-08-22 | [solution](problems/0175-combine-two-tables/solution.sql) · [write-up](problems/0175-combine-two-tables/writeup.qmd) |
+| 176 | [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | 🟡 Medium | `subquery` `null-handling` | 2026-12-09 | [solution](problems/0176-second-highest-salary/solution.sql) · [write-up](problems/0176-second-highest-salary/writeup.qmd) |
 | 182 | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | 🟢 Easy | `self-join` | 2026-06-22 | [solution](problems/0182-duplicate-emails/solution.sql) · [write-up](problems/0182-duplicate-emails/writeup.qmd) |
 | 183 | [Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order/) | 🟢 Easy | `anti-join` | 2026-06-22 | [solution](problems/0183-customers-who-never-order/solution.sql) · [write-up](problems/0183-customers-who-never-order/writeup.qmd) |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | 🟢 Easy | `self-join` `dates` | 2026-06-22 | [solution](problems/0197-rising-temperature/solution.sql) · [write-up](problems/0197-rising-temperature/writeup.qmd) |
@@ -68,8 +69,9 @@ LeetCode profile: [alexlee5124](https://leetcode.com/u/alexlee5124/)
 | 3436 | [Find Valid Emails](https://leetcode.com/problems/find-valid-emails/) | 🟢 Easy | `regex` `filtering` | 2026-12-07 | [solution](problems/3436-find-valid-emails/solution.sql) · [write-up](problems/3436-find-valid-emails/writeup.qmd) |
 | 3465 | [Find Products with Valid Serial Numbers](https://leetcode.com/problems/find-products-with-valid-serial-numbers/) | 🟢 Easy | `regex` `filtering` | 2026-12-07 | [solution](problems/3465-find-products-with-valid-serial-numbers/solution.sql) · [write-up](problems/3465-find-products-with-valid-serial-numbers/writeup.qmd) |
 | 3570 | [Find Books with No Available Copies](https://leetcode.com/problems/find-books-with-no-available-copies/) | 🟢 Easy | `inner-join` `aggregation` `having` | 2026-12-07 | [solution](problems/3570-find-books-with-no-available-copies/solution.sql) · [write-up](problems/3570-find-books-with-no-available-copies/writeup.qmd) |
+| 3793 | [Find Users with High Token Usage](https://leetcode.com/problems/find-users-with-high-token-usage/) | 🟢 Easy | `aggregation` `having` `subquery` | 2026-12-09 | [solution](problems/3793-find-users-with-high-token-usage/solution.sql) · [write-up](problems/3793-find-users-with-high-token-usage/writeup.qmd) |
 
-Techniques practiced: `aggregation` ×21, `filtering` ×9, `subquery` ×7, `having` ×6, `left-join` ×6, `anti-join` ×5, `inner-join` ×5, `null-handling` ×5, `case` ×4, `dates` ×4, `regex` ×4, `string` ×4, `self-join` ×3, `cross-join` ×2, `cte` ×2, `set-operations` ×2, `distinct-on` ×1, `top-n` ×1, `update` ×1
+Techniques practiced: `aggregation` ×22, `filtering` ×9, `subquery` ×9, `having` ×7, `left-join` ×6, `null-handling` ×6, `anti-join` ×5, `inner-join` ×5, `case` ×4, `dates` ×4, `regex` ×4, `string` ×4, `self-join` ×3, `cross-join` ×2, `cte` ×2, `set-operations` ×2, `distinct-on` ×1, `top-n` ×1, `update` ×1
 
 <!-- tracker:end -->
 
