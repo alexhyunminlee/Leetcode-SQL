@@ -79,4 +79,4 @@ ORDER BY
 
 ## Explanation
 
-This solution uses anti-joins to identify the rows where the employee's manager left the company. Before that, we first check that the salary is less thatn 30000 and that the employee's `manager_id` is `NOT NULL`. This is necessary because `manager_id` is a nullable column. If an employee has a null `manager_id` column, then the `NOT EXISTS` clause will return true since the subquery will have no matches. This is generally a better approacht than using `NOT IN`.
+This solution uses anti-joins to identify the rows where the employee's manager left the company. Before that, we first check that the salary is less thatn 30000 and that the employee's `manager_id` is `NOT NULL`. This is necessary because `manager_id` is a nullable column. If an employee has a null `manager_id` column, then the `NOT EXISTS` clause will return true since the subquery will return empty rows. This is generally a better approacht than using `NOT IN`.
