@@ -1,0 +1,93 @@
+---
+title: "Nth Highest Salary"
+number: 177
+difficulty: Medium
+url: https://leetcode.com/problems/nth-highest-salary/
+date: 2026-12-13
+categories: [subquery, null-handling]
+---
+
+## Problem
+
+Table: `Employee`
+
+```
++-------------+------+
+| Column Name | Type |
++-------------+------+
+| id          | int  |
+| salary      | int  |
++-------------+------+
+id is the primary key (column with unique values) for this table.
+Each row of this table contains information about the salary of an employee.
+```
+
+Write a solution to find the `n^th` highest **distinct** salary from the `Employee` table. If there are less than `n` distinct salaries, return `null`.
+
+The result format is in the following example.
+
+**Example 1:**
+
+```
+Input:
+Employee table:
++----+--------+
+| id | salary |
++----+--------+
+| 1  | 100    |
+| 2  | 200    |
+| 3  | 300    |
++----+--------+
+n = 2
+Output:
++------------------------+
+| getNthHighestSalary(2) |
++------------------------+
+| 200                    |
++------------------------+
+```
+
+**Example 2:**
+
+```
+Input:
+Employee table:
++----+--------+
+| id | salary |
++----+--------+
+| 1  | 100    |
++----+--------+
+n = 2
+Output:
++------------------------+
+| getNthHighestSalary(2) |
++------------------------+
+| null                   |
++------------------------+
+```
+
+## Solution
+
+```{sql}
+CREATE OR REPLACE FUNCTION NthHighestSalary(N INT) RETURNS TABLE (Salary INT) AS $$
+#variable_conflict use_column
+BEGIN
+  RETURN QUERY (
+    -- Write your PostgreSQL query statement below.
+    SELECT CASE
+        WHEN N < 1 THEN NULL
+        WHEN N = 1 THEN (SELECT MAX(salary) FROM Employee)
+        ELSE (
+        SELECT DISTINCT salary
+        FROM Employee
+        ORDER BY SALARY DESC
+        OFFSET (N-1) LIMIT 1)
+    END
+  );
+END;
+$$ LANGUAGE plpgsql;
+```
+
+## Explanation
+
+We need to get a couple of edge cases out of the way first. If `N < 1`, that's an error. It doesn't make sense to return the 0th or -1th highest paid salary. If `N=1`, then that's just the highest salary or the `MAX`. In all other cases, we can select the `DISTINCT salary`, order in descending order, then take the `N`th one from that list via the `OFFSET`. If at any point this returns an empty row, the single scalar `SELECT` in the outermost layer returns a `NULL` instead, as desired.
